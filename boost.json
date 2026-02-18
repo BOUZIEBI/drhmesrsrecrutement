@@ -1,0 +1,10 @@
+{
+    "agents": [
+        "cursor"
+    ],
+    "editors": [
+        "vscode"
+    ],
+    "guidelines": [],
+    "herd_mcp": true
+}

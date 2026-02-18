@@ -1,0 +1,30 @@
+export interface Candidat {
+  numero:string;
+  nom:string;
+  prenoms:string;
+  matricule:string;
+  email:string;
+  telephone:string;
+  genre:string;
+  handicap:string;
+  lieu_residence:string;
+  pays_residence:string;
+  lieu_naissance:string;
+  date_naissance:string;
+  nationalite:string;
+  situation_matrimoniale:string;
+  nombre_publication:string;
+  type_recrutement:string;
+  type_concours:string;
+  emploi:string;
+  grade:string;
+  date_nomination_emploi:string;
+  ministere_institution:string;
+  diplome:string;
+  date_obtention:string;
+  universite_delivre_diplome:string;
+  pays_obtention:string;
+  domaine_reesao:string;
+  discipline:string;
+  specialite:string;
+}

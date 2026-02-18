@@ -1,0 +1,51 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+
+.nav-link-container .navbar-nav{
+    height: 80px;
+    overflow: hidden;
+}
+.nav-link-container ul a , .nav-link-container-espace-formation ul a , .nav-link-container-espace-formation-mobile ul a  {
+    text-decoration: none;
+    font-size: 16px;
+    padding: 10px 15px;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    font-weight: 700;
+}
+
+hr.style {
+	height: 10px;
+	border-top:1px solid #D3D3D3;
+}
+hr.style2 {
+	height:2px;
+    background-color:orange;
+    border-radius: 40px;
+}
+
+.shadow-custom{
+    box-shadow: rgba(14, 30, 37, 0.12) 0px 2px 4px 0px, rgba(14, 30, 37, 0.32) 0px 2px 16px 0px;
+}
+.communique-container{
+    box-shadow: rgba(0, 0, 0, 0.15) 2.4px 2.4px 3.2px;
+}
+.inscription-container{
+    box-shadow: rgba(0, 0, 0, 0.12) 0px 1px 3px, rgba(0, 0, 0, 0.24) 0px 1px 2px;
+}
+.lien-connexion{
+    color: gray;
+}
+.lien-connexion:hover{
+    color: green;
+}
+
+.li-menu-item-inactif .groupeitem-menuitem:hover .icon{
+    color: rgb(92, 89, 89);
+}
+.shadow-card{
+    box-shadow: rgba(17, 17, 26, 0.1) 0px 4px 16px, rgba(17, 17, 26, 0.05) 0px 8px 32px;
+}

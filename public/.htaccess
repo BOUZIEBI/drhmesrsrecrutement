@@ -1,0 +1,43 @@
+
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    
+    <IfModule mod_negotiation.c>
+        Options -MultiViews -Indexes
+    </IfModule>
+
+    # Force HTTPS
+    RewriteCond %{HTTPS} !=on
+    RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [L,R=301]
+    
+    <Files ".env">
+        Order allow,deny
+        Deny from all
+    </Files>
+    
+    <FilesMatch "(composer\.json|composer\.lock|artisan|server\.php|webpack\.mix\.js|vite\.config\.js|tsconfig\.json)$">
+        Order allow,deny
+        Deny from all
+    </FilesMatch>
+
+    
+    # Autoriser ton propre domaine
+    RewriteCond %{HTTP_REFERER} !^$
+    RewriteCond %{HTTP_REFERER} !^https://(www\.)?drhrecrutement.izape\.net/ [NC]
+
+    # Bloquer les autres et afficher une image par défaut ou 403
+    RewriteRule \.(jpg|jpeg|png|gif|webp)$ - [F,NC,L]
+
+    
+    # Redirect Trailing Slashes If Not A Folder...
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} (.+)/$
+    RewriteRule ^ %1 [L,R=301]
+
+
+    # Routage Laravel
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+    
+</IfModule>

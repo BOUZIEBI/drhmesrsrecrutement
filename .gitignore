@@ -12,6 +12,8 @@
 .env.dev
 .phpactor.json
 .phpunit.result.cache
+*.zip
+package.zip
 Homestead.json
 Homestead.yaml
 npm-debug.log
